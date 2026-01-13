@@ -1,5 +1,5 @@
-torch==2.5.1
-transformers==4.46.1
+torch==2.8.0
+transformers==4.53.0
 sentencepiece==0.2.0
 vllm==0.6.4
 tqdm==4.67.0
